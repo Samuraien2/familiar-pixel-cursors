@@ -61,13 +61,14 @@ rm -rf $OUT
 mkdir -p $OUT/cursors
 cp index.theme $OUT/
 
-cursor 0:0 arrow 0 0 left_ptr
+cursor 0:0 arrow 0 0 left_ptr default
 cursor 16:0 hand 3 0 hand1 pointer
 cursor 32:0 text 2 4 xterm
 cursor 48:0 grab 4 5 grab
 cursor 64:0 grabbing 4 3 grabbing move
 cursor 80:0 zoom-in 4 4 zoom-in
 cursor 96:0 zoom-out 4 4 zoom-out
+cursor 112:0 color-picker 0 7 color-picker
 
 cursor 0:16 ns-resize 2 5 ns-resize sb_v_double_arrow double_arrow row-resize
 cursor 16:16 ew-resize 5 2 ew-resize sb_h_double_arrow col-resize
